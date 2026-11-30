@@ -1,0 +1,58 @@
+name: Sugerir una web
+description: Propón una web útil para añadir a la lista
+title: "[Web] "
+labels: ["sugerencia"]
+body:
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre de la web
+      description: Escribe el nombre oficial.
+      placeholder: "Ejemplo: Photopea"
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: Enlace oficial y completo.
+      placeholder: "https://..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: categoria
+    attributes:
+      label: Categoría
+      description: Elige la categoría que mejor encaje.
+      options:
+        - Diseño e imagen
+        - Vídeo y audio
+        - Archivos y PDF
+        - Aprender y estudiar
+        - Desarrollo
+    validations:
+      required: true
+
+  - type: textarea
+    id: explicacion
+    attributes:
+      label: Explicación
+      description: Cuéntanos qué hace, para quién es y por qué es útil.
+      placeholder: "Qué hace, para quién y por qué debería estar en la lista."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: gratis
+    attributes:
+      label: ¿Es gratis?
+      description: Indica el tipo de acceso gratuito.
+      options:
+        - Gratis
+        - Tiene plan gratis real
+        - Requiere cuenta de Google u otra cuenta
+        - No lo sé
+    validations:
+      required: true
