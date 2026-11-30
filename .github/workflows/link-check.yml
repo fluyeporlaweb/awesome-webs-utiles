@@ -43,6 +43,8 @@ jobs:
             --timeout 20
             --exclude "img.shields.io"
             --exclude "awesome.re"
+            --exclude "tiktok.com"
+            --exclude "instagram.com"
             './README.md'
 
       - name: Create issue on failure
