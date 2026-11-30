@@ -1,6 +1,6 @@
 # Awesome Webs Útiles
 
-Lista curada de webs útiles y gratis o con plan gratis que funcionan en el navegador, verificadas a mano por Fluye por la Web. Incluye categorías de diseño e imagen, vídeo y audio, archivos y PDF, aprender y estudiar, y desarrollo.
+Lista curada de webs útiles y gratis o con plan gratis que funcionan en el navegador, verificadas a mano por Fluye por la Web. Incluye categorías de diseño e imagen, vídeo y audio, archivos y PDF, aprender y estudiar, desarrollo, herramientas de IA y utilidades del día a día.
 
 - [README con la lista completa](https://github.com/fluyeporlaweb/awesome-webs-utiles/blob/main/README.md)
 - [Versión web con buscador](https://fluyeporlaweb.com/webs/)

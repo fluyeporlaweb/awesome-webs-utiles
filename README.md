@@ -11,15 +11,17 @@ Una lista curada de webs útiles y gratis o con plan gratis que funcionan direct
 
 Hay una versión web con buscador en https://fluyeporlaweb.com/webs/ y publicamos webs nuevas cada semana en Telegram: https://t.me/fluyeporlaweb.
 
-Verificado: 28-30 nov 2026.
+Verificado: 28-30 nov 2026 (webs añadidas el 30 nov auditadas por Fluye ese día).
 
 ## Índice
 
-- [🎨 Diseño e imagen (6)](#-diseño-e-imagen)
+- [🎨 Diseño e imagen (7)](#-diseño-e-imagen)
 - [🎬 Vídeo y audio (3)](#-vídeo-y-audio)
 - [📄 Archivos y PDF (4)](#-archivos-y-pdf)
-- [📚 Aprender y estudiar (2)](#-aprender-y-estudiar)
+- [📚 Aprender y estudiar (7)](#-aprender-y-estudiar)
 - [💻 Desarrollo (2)](#-desarrollo)
+- [🤖 Herramientas de IA (4)](#-herramientas-de-ia)
+- [🧰 Utilidades del día a día (5)](#-utilidades-del-día-a-día)
 - [Preguntas frecuentes](#preguntas-frecuentes)
 - [Contribuir](#contribuir)
 - [Licencia](#licencia)
@@ -33,6 +35,7 @@ Herramientas para editar, comprimir y crear imágenes y diagramas directamente e
 - [Excalidraw](https://excalidraw.com) - Pizarra de diagramas con aspecto dibujado a mano, sin cuenta y con colaboración en tiempo real. Es gratis, con Excalidraw+ de pago opcional para equipos. *Nota: no abras archivos .excalidraw de desconocidos.*
 - [Haikei](https://haikei.app) - Generador de fondos y formas SVG como olas, blobs y degradados. Es gratis y sin registro.
 - [Photopea](https://www.photopea.com) - Editor de imágenes con capas en el navegador que abre archivos PSD, sin registro ni tarjeta. Es gratis y se financia con publicidad; alternativa a Photoshop. *Nota: existen clones; la oficial es photopea.com.*
+- [remove.bg](https://www.remove.bg/es) - Quita el fondo de una foto con IA en segundos y te deja ponerle otro o descargarla transparente. Gratis y sin registro en calidad de vista previa. Alternativa a Photoshop. *Nota: La alta resolución es de pago. Es de Canva; ojo con clones como remove-background.com.*
 - [Squoosh](https://squoosh.app) - Comprime y convierte imágenes (WebP, AVIF, JPEG) comparando el antes y el después. De Google Chrome Labs, funciona todo en tu navegador; gratis y open source.
 
 ## 🎬 Vídeo y audio
@@ -57,7 +60,12 @@ Soluciones para enviar archivos, compartirlos y trabajar con PDF sin cuenta.
 Recursos para aprender a programar y estudiar con ayuda de la IA desde el navegador.
 
 - [Coddy.tech](https://coddy.tech) - Aprende a programar en el navegador como en Duolingo, con Python, JavaScript, SQL y más, retos diarios y un tutor de IA que da pistas. Empiezas gratis y sin tarjeta.
+- [Falstad Circuit Simulator](https://www.falstad.com/circuit/) - Simulador de circuitos en el navegador: ves la corriente en directo y trae decenas de ejemplos. Sin registro. *Nota: Ideal para estudiar; para diseño profesional, mejor SPICE.*
+- [Free Programming Books](https://ebookfoundation.github.io/free-programming-books/) - Miles de libros, cursos y podcasts de programación gratis y legales, ordenados por lenguaje, con sección en español. *Nota: La lista comprueba que son gratis, no la seguridad de cada web enlazada.*
 - [Gemini Notebook (antes NotebookLM)](https://notebook.google.com) - De Google: subes PDF o enlaces, le preguntas y responde con tus fuentes, además de generar resúmenes en audio. Necesitas cuenta de Google.
+- [Monkeytype](https://monkeytype.com) - Test de mecanografía que mide tus palabras por minuto y tu precisión en directo, con palabras en español. Sin cuenta. *Nota: Usa solo monkeytype.com: hay clones con publicidad engañosa.*
+- [roadmap.sh](https://roadmap.sh) - Rutas paso a paso para aprender frontend, backend, IA, ciberseguridad y más, con recursos en cada paso. Gratis; la cuenta solo guarda tu progreso. *Nota: El contenido no se puede redistribuir (licencia propia).*
+- [Zygote Body](https://www.zygotebody.com) - Anatomía humana en 3D en el navegador: giras el cuerpo y quitas capas de piel, músculos, órganos y huesos. El modelo básico es gratis y sin cuenta. *Nota: En inglés; las escenas premium son de pago.*
 
 ## 💻 Desarrollo
 
@@ -65,6 +73,25 @@ Utilidades para desarrolladores que se ejecutan en el navegador o que recopilan 
 
 - [free-for.dev](https://free-for.dev/) - Lista mantenida desde 2015 de servicios SaaS y PaaS con plan gratis útil para desarrolladores.
 - [SVGOMG](https://jakearchibald.github.io/svgomg/) - Interfaz web de SVGO para limpiar y aligerar SVG, todo en local. Es gratis y open source.
+
+## 🤖 Herramientas de IA
+
+Herramientas con inteligencia artificial que funcionan en el navegador, con plan gratis o créditos gratis.
+
+- [DeepL](https://www.deepl.com/es/translator) - Traductor con IA de tono natural; sin cuenta traduce hasta 1.500 caracteres cada vez, y DeepL Write corrige lo que escribes. Alternativa a Google Translate. *Nota: En la versión gratis no pegues datos privados: se usan para mejorar el servicio.*
+- [Gamma](https://gamma.app) - Le escribes un tema y la IA crea la presentación con textos, imágenes y diseño; exporta a PowerPoint, PDF o Google Slides. Alternativa a PowerPoint. *Nota: Los créditos gratis de registro no se recargan. No abras decks de desconocidos (se usan en phishing).*
+- [Napkin AI](https://www.napkin.ai) - Pegas un texto y la IA te propone diagramas, infografías y gráficos editables. Plan gratis con créditos cada semana. *Nota: Pide cuenta; en gratis exporta PNG o PDF con su marca.*
+- [Suno](https://suno.com) - Crea canciones completas con letra y voz a partir de una descripción y un estilo. Con cuenta gratis, créditos diarios para unas diez canciones. *Nota: En el plan gratis no hay uso comercial. Solo suno.com (hay clones y APK falsas).*
+
+## 🧰 Utilidades del día a día
+
+Webs gratis para el día a día: cocina, reparaciones, privacidad y entretenimiento.
+
+- [Have I Been Pwned](https://haveibeenpwned.com) - Escribes tu correo y te dice en qué filtraciones de datos ha salido. De Troy Hunt, desde 2013; gratis y con avisos de nuevas filtraciones. *Nota: Solo haveibeenpwned.com (hay imitaciones). Web en inglés.*
+- [iFixit](https://es.ifixit.com) - Guías gratis paso a paso, con fotos, para reparar móviles, portátiles, consolas y más. En español y sin cuenta. *Nota: Comprueba que la guía es de tu modelo exacto. Ganan vendiendo piezas y herramientas.*
+- [JustDeleteMe](https://justdeleteme.xyz) - Directorio con enlaces directos para borrar tus cuentas de miles de servicios, con la dificultad de cada uno. Gratis y open source. *Nota: El dominio actual es justdeleteme.xyz; sus extensiones y apps de las tiendas no son oficiales.*
+- [Radio Garden](https://radio.garden) - Giras un globo 3D y escuchas en directo radios de cualquier país. Gratis y sin registro. *Nota: La web está en inglés, pero tiene radios en español de todo el mundo.*
+- [SuperCook](https://www.supercook.com) - Marcas los ingredientes que tienes en casa y te enseña recetas que puedes hacer con ellos, también en español. Sin cuenta. *Nota: No es supercook.me. Revisa las cantidades en la web original de cada receta.*
 
 ## Preguntas frecuentes
 
@@ -83,6 +110,10 @@ Cada web se revisa a mano por Fluye por la Web para comprobar que funciona en el
 ### ¿Cuál es la mejor alternativa gratis a Photoshop, Canva o Acrobat?
 
 Photopea es la alternativa a Photoshop para editar imágenes con capas y abrir PSD; Canvix es la alternativa open source a Canva; y SimplePDF es la alternativa a Acrobat para rellenar, firmar y editar PDF sin cuenta ni marca de agua.
+
+### ¿Cuál es la mejor alternativa gratis a Google Translate o a PowerPoint?
+
+DeepL es la alternativa a Google Translate con un tono más natural: sin cuenta traduce hasta 1.500 caracteres cada vez. Gamma es la alternativa con IA a PowerPoint: crea la presentación a partir de un tema y la exporta a PowerPoint, PDF o Google Slides, con créditos gratis al registrarte.
 
 ### ¿Cómo propongo una web?
 
