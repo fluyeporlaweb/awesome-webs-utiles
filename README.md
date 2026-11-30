@@ -36,17 +36,17 @@ Herramientas para editar, comprimir y crear imágenes y diagramas directamente e
 
 - [Canvix](https://canvix.app) - Editor de diseño open source (MIT) con arrastrar y soltar, plantillas y exportación, que además se puede autoalojar (repo mir-ashiq/canvix). Alternativa gratis a Canva para quien busca una opción libre. *Nota: proyecto joven de un solo mantenedor.* [Ficha](https://fluyeporlaweb.com/repos/#canvix)
 - [diagrams.net (draw.io)](https://app.diagrams.net) - Crea diagramas de flujo, arquitectura y organigramas sin registro, y guarda en tu equipo o en tu nube. Es gratis y una alternativa a Visio y Lucidchart. [Ficha](https://fluyeporlaweb.com/webs/#diagrams-net)
-- [Excalidraw](https://excalidraw.com) - Pizarra de diagramas con aspecto dibujado a mano, sin cuenta y con colaboración en tiempo real. Es gratis, con Excalidraw+ de pago opcional para equipos. *Nota: no abras archivos .excalidraw de desconocidos.* [Ficha](https://fluyeporlaweb.com/webs/#excalidraw)
+- [Excalidraw](https://excalidraw.com) - Pizarra de diagramas con aspecto dibujado a mano, sin cuenta y con colaboración en tiempo real. Es gratis, con Excalidraw+ de pago opcional para equipos. *Nota: no abras archivos .excalidraw de desconocidos.* [Ficha](https://fluyeporlaweb.com/webs/excalidraw/)
 - [Haikei](https://haikei.app) - Generador de fondos y formas SVG como olas, blobs y degradados. Es gratis y sin registro. [Ficha](https://fluyeporlaweb.com/webs/#haikei)
-- [Photopea](https://www.photopea.com) - Editor de imágenes con capas en el navegador que abre archivos PSD, sin registro ni tarjeta. Es gratis y se financia con publicidad; alternativa a Photoshop. *Nota: existen clones; la oficial es photopea.com.* [Ficha](https://fluyeporlaweb.com/webs/#photopea)
+- [Photopea](https://www.photopea.com) - Editor de imágenes con capas en el navegador que abre archivos PSD, sin registro ni tarjeta. Es gratis y se financia con publicidad; alternativa a Photoshop. *Nota: existen clones; la oficial es photopea.com.* [Ficha](https://fluyeporlaweb.com/webs/photopea/)
 - [remove.bg](https://www.remove.bg/es) - Quita el fondo de una foto con IA en segundos y te deja ponerle otro o descargarla transparente. Gratis y sin registro en calidad de vista previa. Alternativa a Photoshop. *Nota: La alta resolución es de pago. Es de Canva; ojo con clones como remove-background.com.*
-- [Squoosh](https://squoosh.app) - Comprime y convierte imágenes (WebP, AVIF, JPEG) comparando el antes y el después. De Google Chrome Labs, funciona todo en tu navegador; gratis y open source. [Ficha](https://fluyeporlaweb.com/webs/#squoosh)
+- [Squoosh](https://squoosh.app) - Comprime y convierte imágenes (WebP, AVIF, JPEG) comparando el antes y el después. De Google Chrome Labs, funciona todo en tu navegador; gratis y open source. [Ficha](https://fluyeporlaweb.com/webs/squoosh/)
 
 ## 🎬 Vídeo y audio
 
 Webs para descargar, editar y convertir vídeo y audio sin instalar programas.
 
-- [cobalt](https://cobalt.tools) - Pegas el enlace de un vídeo o audio público y te devuelve el archivo, sin instalar nada. Es open source (AGPL-3.0). *Nota: úsalo solo con contenido que tengas derecho a descargar.* [Ficha](https://fluyeporlaweb.com/webs/#cobalt)
+- [cobalt](https://cobalt.tools) - Pegas el enlace de un vídeo o audio público y te devuelve el archivo, sin instalar nada. Es open source (AGPL-3.0). *Nota: úsalo solo con contenido que tengas derecho a descargar.* [Ficha](https://fluyeporlaweb.com/webs/cobalt/)
 - [Ezgif](https://ezgif.com) - Crea, recorta, optimiza y convierte GIF y vídeos cortos sin cuenta. Es gratis y lleva publicidad. *Nota: algunas herramientas suben el archivo a su servidor y lo borran a la hora.* [Ficha](https://fluyeporlaweb.com/webs/#ezgif)
 - [Wavacity](https://wavacity.com) - Editor de audio estilo Audacity en el navegador, gratis y sin registro. *Nota: es un port independiente, no es la versión oficial de Audacity.* [Ficha](https://fluyeporlaweb.com/webs/#wavacity)
 
@@ -56,7 +56,7 @@ Soluciones para enviar archivos, compartirlos y trabajar con PDF sin cuenta.
 
 - [PairDrop](https://pairdrop.net) - Pasa archivos entre móvil y ordenador de la misma red mediante WebRTC, sin instalar nada. Es open source y una alternativa gratis a AirDrop. [Ficha](https://fluyeporlaweb.com/webs/#pairdrop)
 - [SimplePDF](https://simplepdf.com) - Rellena, firma y edita PDF sin cuenta ni marca de agua. En el modo gratis el PDF no sale de tu equipo; alternativa a Acrobat, con planes de empresa aparte. [Ficha](https://fluyeporlaweb.com/webs/#simplepdf)
-- [SwissTransfer](https://www.swisstransfer.com) - Envía hasta 50 GB gratis y sin registro, con enlaces de hasta 30 días. Es de Infomaniak (Suiza). *Nota: su marca se usa como cebo de phishing.* [Ficha](https://fluyeporlaweb.com/webs/#swisstransfer)
+- [SwissTransfer](https://www.swisstransfer.com) - Envía hasta 50 GB gratis y sin registro, con enlaces de hasta 30 días. Es de Infomaniak (Suiza). *Nota: su marca se usa como cebo de phishing.* [Ficha](https://fluyeporlaweb.com/webs/swisstransfer/)
 - [Wormhole](https://wormhole.app) - Comparte archivos de hasta 10 GB con cifrado de extremo a extremo y enlaces que caducan. Es gratis y sin cuenta. [Ficha](https://fluyeporlaweb.com/webs/#wormhole)
 
 ## 📚 Aprender y estudiar
