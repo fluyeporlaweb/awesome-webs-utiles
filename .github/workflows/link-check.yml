@@ -45,6 +45,7 @@ jobs:
             --exclude "awesome.re"
             --exclude "tiktok.com"
             --exclude "instagram.com"
+            --exclude "gamma.app"
             './README.md'
 
       - name: Create issue on failure
