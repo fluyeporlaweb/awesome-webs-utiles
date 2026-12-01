@@ -150,6 +150,10 @@ Sí, hay una versión web con buscador en https://fluyeporlaweb.com/webs/ y las 
 - [prospectforge](https://github.com/fluyeporlaweb/prospectforge): prospección B2B open source con Apify.
 - [Repos de GitHub comprobados](https://fluyeporlaweb.com/repos/) y [webs útiles con buscador](https://fluyeporlaweb.com/webs/) en fluyeporlaweb.com.
 
+Fluye por la Web hace listas curadas, herramientas open source de marketing y distribución orgánica (SEO y AEO) para marcas y herramientas de IA. Colaboraciones: fluyeporlaweb@gmail.com.
+
+¿Trabajas con un agente de código? Mira [AGENTS.md](AGENTS.md).
+
 ## Licencia
 
 Este proyecto se publica bajo la licencia [MIT](LICENSE).
