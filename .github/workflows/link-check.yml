@@ -54,6 +54,7 @@ jobs:
             --exclude "tiktok.com"
             --exclude "instagram.com"
             --exclude "gamma.app"
+            --exclude "youtube.com"
             --exclude "github.com/fluyeporlaweb/awesome-webs-utiles"
             './README.md'
 
