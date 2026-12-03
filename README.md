@@ -15,14 +15,14 @@ Aquí encontrarás páginas web interesantes y herramientas online gratis, sin i
 
 Hay una versión web con buscador en https://fluyeporlaweb.com/webs/ y publicamos webs nuevas cada semana en Telegram: https://t.me/fluyeporlaweb.
 
-Verificado: 28-30 nov 2026 (webs añadidas el 30 nov auditadas por Fluye ese día).
+Verificado: 28-30 nov 2026 y 3 dic 2026 (webs añadidas el 30 nov auditadas por Fluye ese día; las añadidas el 3 dic, auditadas por Fluye el 30 nov y comprobadas en vivo hoy).
 
 ## Índice
 
 - [🎨 Diseño e imagen (7)](#-diseño-e-imagen)
 - [🎬 Vídeo y audio (3)](#-vídeo-y-audio)
 - [📄 Archivos y PDF (4)](#-archivos-y-pdf)
-- [📚 Aprender y estudiar (7)](#-aprender-y-estudiar)
+- [📚 Aprender y estudiar (10)](#-aprender-y-estudiar)
 - [💻 Desarrollo (2)](#-desarrollo)
 - [🤖 Herramientas de IA (4)](#-herramientas-de-ia)
 - [🧰 Utilidades del día a día (5)](#-utilidades-del-día-a-día)
@@ -63,11 +63,14 @@ Soluciones para enviar archivos, compartirlos y trabajar con PDF sin cuenta.
 
 Recursos para aprender a programar y estudiar con ayuda de la IA desde el navegador.
 
+- [Claude Academy](https://academy.claude.com) - Los cursos oficiales de Anthropic para aprender Claude y Claude Code, en vídeo y gratis: catálogo de unos 24 cursos sin pago. El temario se ve sin cuenta; el login solo guarda tu progreso. *Nota: la web usa servicios de marketing de terceros (chat, analítica y email).*
 - [Coddy.tech](https://coddy.tech) - Aprende a programar en el navegador como en Duolingo, con Python, JavaScript, SQL y más, retos diarios y un tutor de IA que da pistas. Empiezas gratis y sin tarjeta. [Ficha](https://fluyeporlaweb.com/webs/#coddy)
+- [CS50 AI de Harvard](https://cs50.harvard.edu/ai/) - Curso introductorio de inteligencia artificial de Harvard, gratis completo: 7 semanas y 12 proyectos con corrección automática. El certificado propio de CS50 es gratis si apruebas los proyectos. *Nota: hay requisitos previos (Python) y el certificado verificado de edX es de pago aparte.*
 - [Falstad Circuit Simulator](https://www.falstad.com/circuit/) - Simulador de circuitos en el navegador: ves la corriente en directo y trae decenas de ejemplos. Sin registro. *Nota: Ideal para estudiar; para diseño profesional, mejor SPICE.*
 - [Free Programming Books](https://ebookfoundation.github.io/free-programming-books/) - Miles de libros, cursos y podcasts de programación gratis y legales, ordenados por lenguaje, con sección en español. *Nota: La lista comprueba que son gratis, no la seguridad de cada web enlazada.*
 - [Gemini Notebook (antes NotebookLM)](https://notebook.google.com) - De Google: subes PDF o enlaces, le preguntas y responde con tus fuentes, además de generar resúmenes en audio. Necesitas cuenta de Google. [Ficha](https://fluyeporlaweb.com/webs/#gemini-notebook)
 - [Monkeytype](https://monkeytype.com) - Test de mecanografía que mide tus palabras por minuto y tu precisión en directo, con palabras en español. Sin cuenta. *Nota: Usa solo monkeytype.com: hay clones con publicidad engañosa.*
+- [OpenAI Academy](https://academy.openai.com) - Academy gratuita de OpenAI: cursos en vídeo sobre sus modelos y la API, bootcamps en directo de Codex y comunidades. Gratis y abierto a todos; solo pide cuenta de OpenAI para inscribirte. *Nota: el contenido es sobre todo en inglés.*
 - [roadmap.sh](https://roadmap.sh) - Rutas paso a paso para aprender frontend, backend, IA, ciberseguridad y más, con recursos en cada paso. Gratis; la cuenta solo guarda tu progreso. *Nota: El contenido no se puede redistribuir (licencia propia).*
 - [Zygote Body](https://www.zygotebody.com) - Anatomía humana en 3D en el navegador: giras el cuerpo y quitas capas de piel, músculos, órganos y huesos. El modelo básico es gratis y sin cuenta. *Nota: En inglés; las escenas premium son de pago.*
 
@@ -109,7 +112,7 @@ La mayoría son gratis o tienen un plan gratis real, y así se indica en cada fi
 
 ### ¿Cómo se verifican?
 
-Cada web se revisa a mano por Fluye por la Web para comprobar que funciona en el navegador y que su condición de gratis o plan gratis es real. Esta versión se verificó del 28 al 30 de noviembre de 2026.
+Cada web se revisa a mano por Fluye por la Web para comprobar que funciona en el navegador y que su condición de gratis o plan gratis es real. Esta versión se verificó del 28 al 30 de noviembre de 2026 y el 3 de diciembre de 2026.
 
 ### ¿Cuál es la mejor alternativa gratis a Photoshop, Canva o Acrobat?
 
@@ -125,7 +128,7 @@ Squoosh, de Google Chrome Labs, comprime y convierte a WebP, AVIF o JPEG compara
 
 ### ¿Qué webs hay para aprender a programar gratis?
 
-Coddy.tech enseña Python, JavaScript, SQL y más con retos diarios y un tutor de IA, y empiezas gratis y sin tarjeta. Para estudiar con tus propios apuntes, Gemini Notebook responde citando tus PDF o enlaces.
+Coddy.tech enseña Python, JavaScript, SQL y más con retos diarios y un tutor de IA, y empiezas gratis y sin tarjeta. Para cursos oficiales gratis de IA, Claude Academy reúne el catálogo de Anthropic y OpenAI Academy el de OpenAI; y CS50 AI de Harvard es el curso completo de referencia. Para estudiar con tus propios apuntes, Gemini Notebook responde citando tus PDF o enlaces.
 
 ### ¿Cuál es la mejor alternativa gratis a Google Translate o a PowerPoint?
 
