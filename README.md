@@ -15,7 +15,7 @@ Aquí encontrarás páginas web interesantes y herramientas online gratis, sin i
 
 Hay una versión web con buscador en https://fluyeporlaweb.com/webs/ y publicamos webs nuevas cada semana en Telegram: https://t.me/fluyeporlaweb.
 
-Verificado: 28-30 nov 2026 y 3 dic 2026 (webs añadidas el 30 nov auditadas por Fluye ese día; las añadidas el 3 dic, auditadas por Fluye el 30 nov y comprobadas en vivo hoy).
+Verificado: 28-30 nov 2026, 3 dic 2026 y 7 dic 2026 (cada web se audita por Fluye antes de entrar y se comprueba en vivo el día que se añade).
 
 ## Índice
 
@@ -25,7 +25,7 @@ Verificado: 28-30 nov 2026 y 3 dic 2026 (webs añadidas el 30 nov auditadas por 
 - [📚 Aprender y estudiar (10)](#-aprender-y-estudiar)
 - [💻 Desarrollo (2)](#-desarrollo)
 - [🤖 Herramientas de IA (4)](#-herramientas-de-ia)
-- [🧰 Utilidades del día a día (5)](#-utilidades-del-día-a-día)
+- [🧰 Utilidades del día a día (6)](#-utilidades-del-día-a-día)
 - [Preguntas frecuentes](#preguntas-frecuentes)
 - [Contribuir](#contribuir)
 - [Licencia](#licencia)
@@ -96,6 +96,7 @@ Webs gratis para el día a día: cocina, reparaciones, privacidad y entretenimie
 
 - [Have I Been Pwned](https://haveibeenpwned.com) - Escribes tu correo y te dice en qué filtraciones de datos ha salido. De Troy Hunt, desde 2013; gratis y con avisos de nuevas filtraciones. *Nota: Solo haveibeenpwned.com (hay imitaciones). Web en inglés.*
 - [iFixit](https://es.ifixit.com) - Guías gratis paso a paso, con fotos, para reparar móviles, portátiles, consolas y más. En español y sin cuenta. *Nota: Comprueba que la guía es de tu modelo exacto. Ganan vendiendo piezas y herramientas.*
+- [JellyKit](https://jellykit.site) - Caja con más de 540 herramientas que corren en tu navegador sin cuenta y sin subir el archivo: PDF, imagen, vídeo, facturas y más. Suelta el fichero y te sugiere qué hacer. *Nota: proyecto joven (dominio de octubre de 2026) y sin código público; con archivos sensibles, comprueba en la pestaña de red que el fichero no sale de tu equipo.*
 - [JustDeleteMe](https://justdeleteme.xyz) - Directorio con enlaces directos para borrar tus cuentas de miles de servicios, con la dificultad de cada uno. Gratis y open source. *Nota: El dominio actual es justdeleteme.xyz; sus extensiones y apps de las tiendas no son oficiales.*
 - [Radio Garden](https://radio.garden) - Giras un globo 3D y escuchas en directo radios de cualquier país. Gratis y sin registro. *Nota: La web está en inglés, pero tiene radios en español de todo el mundo.*
 - [SuperCook](https://www.supercook.com) - Marcas los ingredientes que tienes en casa y te enseña recetas que puedes hacer con ellos, también en español. Sin cuenta. *Nota: No es supercook.me. Revisa las cantidades en la web original de cada receta.*
@@ -112,7 +113,7 @@ La mayoría son gratis o tienen un plan gratis real, y así se indica en cada fi
 
 ### ¿Cómo se verifican?
 
-Cada web se revisa a mano por Fluye por la Web para comprobar que funciona en el navegador y que su condición de gratis o plan gratis es real. Esta versión se verificó del 28 al 30 de noviembre de 2026 y el 3 de diciembre de 2026.
+Cada web se revisa a mano por Fluye por la Web para comprobar que funciona en el navegador y que su condición de gratis o plan gratis es real. Esta versión se verificó del 28 al 30 de noviembre de 2026 y el 3 y el 7 de diciembre de 2026.
 
 ### ¿Cuál es la mejor alternativa gratis a Photoshop, Canva o Acrobat?
 
@@ -151,6 +152,7 @@ Sí, hay una versión web con buscador en https://fluyeporlaweb.com/webs/ y las 
 - [awesome-design-stack](https://github.com/fluyeporlaweb/awesome-design-stack): recursos de diseño web, sistemas de diseño y skills para agentes.
 - [ai-agent-tools](https://github.com/fluyeporlaweb/ai-agent-tools): herramientas, APIs y servidores MCP para agentes de IA.
 - [prospectforge](https://github.com/fluyeporlaweb/prospectforge): prospección B2B open source con Apify.
+- [gh500index](https://github.com/fluyeporlaweb/gh500index): los 500 repos de GitHub con más estrellas, ordenados cada día, con datos abiertos en CSV y JSON.
 - [Repos de GitHub comprobados](https://fluyeporlaweb.com/repos/) y [webs útiles con buscador](https://fluyeporlaweb.com/webs/) en fluyeporlaweb.com.
 
 Fluye por la Web hace listas curadas, herramientas open source de marketing y distribución orgánica (SEO y AEO) para marcas y herramientas de IA. Colaboraciones: fluyeporlaweb@gmail.com.
