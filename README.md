@@ -25,7 +25,7 @@ Verificado: 28-30 nov 2026, 3 dic 2026 y 7 dic 2026 (cada web se audita por Fluy
 - [📚 Aprender y estudiar (10)](#-aprender-y-estudiar)
 - [💻 Desarrollo (2)](#-desarrollo)
 - [🤖 Herramientas de IA (4)](#-herramientas-de-ia)
-- [🧰 Utilidades del día a día (6)](#-utilidades-del-día-a-día)
+- [🧰 Utilidades del día a día (7)](#-utilidades-del-día-a-día)
 - [Preguntas frecuentes](#preguntas-frecuentes)
 - [Contribuir](#contribuir)
 - [Licencia](#licencia)
@@ -94,6 +94,7 @@ Herramientas con inteligencia artificial que funcionan en el navegador, con plan
 
 Webs gratis para el día a día: cocina, reparaciones, privacidad y entretenimiento.
 
+- [AutoCat](https://autocatsol.com) - Suite gratis de 176 herramientas que funcionan en el navegador, de PDF, imagen, contraseña y QR a texto y JSON, más un chequeo de riesgo de tokens de Solana con la puntuación RugCheck y sus avisos. Se usa sin registro y sin monedero. *Nota: la web está en inglés.*
 - [Have I Been Pwned](https://haveibeenpwned.com) - Escribes tu correo y te dice en qué filtraciones de datos ha salido. De Troy Hunt, desde 2013; gratis y con avisos de nuevas filtraciones. *Nota: Solo haveibeenpwned.com (hay imitaciones). Web en inglés.*
 - [iFixit](https://es.ifixit.com) - Guías gratis paso a paso, con fotos, para reparar móviles, portátiles, consolas y más. En español y sin cuenta. *Nota: Comprueba que la guía es de tu modelo exacto. Ganan vendiendo piezas y herramientas.*
 - [JellyKit](https://jellykit.site) - Caja con más de 540 herramientas que corren en tu navegador sin cuenta y sin subir el archivo: PDF, imagen, vídeo, facturas y más. Suelta el fichero y te sugiere qué hacer. *Nota: proyecto joven (dominio de octubre de 2026) y sin código público; con archivos sensibles, comprueba en la pestaña de red que el fichero no sale de tu equipo.*
