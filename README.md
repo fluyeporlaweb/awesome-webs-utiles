@@ -20,7 +20,7 @@ Verificado: 28-30 nov 2026, 3 dic 2026 y 7 dic 2026 (cada web se audita por Fluy
 ## Índice
 
 - [🎨 Diseño e imagen (7)](#-diseño-e-imagen)
-- [🎬 Vídeo y audio (3)](#-vídeo-y-audio)
+- [🎬 Vídeo y audio (4)](#-vídeo-y-audio)
 - [📄 Archivos y PDF (4)](#-archivos-y-pdf)
 - [📚 Aprender y estudiar (10)](#-aprender-y-estudiar)
 - [💻 Desarrollo (2)](#-desarrollo)
@@ -48,6 +48,7 @@ Webs para descargar, editar y convertir vídeo y audio sin instalar programas.
 
 - [cobalt](https://cobalt.tools) - Pegas el enlace de un vídeo o audio público y te devuelve el archivo, sin instalar nada. Es open source (AGPL-3.0). *Nota: úsalo solo con contenido que tengas derecho a descargar.* [Ficha](https://fluyeporlaweb.com/webs/cobalt/)
 - [Ezgif](https://ezgif.com) - Crea, recorta, optimiza y convierte GIF y vídeos cortos sin cuenta. Es gratis y lleva publicidad. *Nota: algunas herramientas suben el archivo a su servidor y lo borran a la hora.* [Ficha](https://fluyeporlaweb.com/webs/#ezgif)
+- [SpokesX Video Tools](https://www.spokesx.com/tools) - Conjunto de 17 calculadoras y validadores gratis para vídeo en el navegador (tasa de bits y peso de archivo, sonoridad LUFS, subtítulos WebVTT/SRT, contraste WCAG de miniaturas e incrustación HTML5 ligera), sin registro ni subida de archivos. *Nota: Web en inglés; las utilidades de /tools son gratis y locales, mientras que el estudio de generación de vídeo con IA de la web principal es de pago.*
 - [Wavacity](https://wavacity.com) - Editor de audio estilo Audacity en el navegador, gratis y sin registro. *Nota: es un port independiente, no es la versión oficial de Audacity.* [Ficha](https://fluyeporlaweb.com/webs/#wavacity)
 
 ## 📄 Archivos y PDF
