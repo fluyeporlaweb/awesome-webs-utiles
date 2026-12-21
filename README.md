@@ -25,7 +25,7 @@ Verificado: 28-30 nov 2026, 3 dic 2026 y 7 dic 2026 (cada web se audita por Fluy
 - [📚 Aprender y estudiar (10)](#-aprender-y-estudiar)
 - [💻 Desarrollo (2)](#-desarrollo)
 - [🤖 Herramientas de IA (4)](#-herramientas-de-ia)
-- [🧰 Utilidades del día a día (6)](#-utilidades-del-día-a-día)
+- [🧰 Utilidades del día a día (7)](#-utilidades-del-día-a-día)
 - [Preguntas frecuentes](#preguntas-frecuentes)
 - [Contribuir](#contribuir)
 - [Licencia](#licencia)
@@ -100,6 +100,7 @@ Webs gratis para el día a día: cocina, reparaciones, privacidad y entretenimie
 - [JustDeleteMe](https://justdeleteme.xyz) - Directorio con enlaces directos para borrar tus cuentas de miles de servicios, con la dificultad de cada uno. Gratis y open source. *Nota: El dominio actual es justdeleteme.xyz; sus extensiones y apps de las tiendas no son oficiales.*
 - [Radio Garden](https://radio.garden) - Giras un globo 3D y escuchas en directo radios de cualquier país. Gratis y sin registro. *Nota: La web está en inglés, pero tiene radios en español de todo el mundo.*
 - [SuperCook](https://www.supercook.com) - Marcas los ingredientes que tienes en casa y te enseña recetas que puedes hacer con ellos, también en español. Sin cuenta. *Nota: No es supercook.me. Revisa las cantidades en la web original de cada receta.*
+- [Visual Timer](https://visualtimer.org/) - Temporizador gratuito que muestra cuánto tiempo queda con un círculo o una barra de progreso. Puedes ponerlo a pantalla completa para controlar los turnos en una reunión sin crear una cuenta. *Nota: la interfaz está en inglés.*
 
 ## Preguntas frecuentes
 
