@@ -25,7 +25,7 @@ Verificado: 28-30 nov 2026, 3 dic 2026 y 7 dic 2026 (cada web se audita por Fluy
 - [📚 Aprender y estudiar (10)](#-aprender-y-estudiar)
 - [💻 Desarrollo (2)](#-desarrollo)
 - [🤖 Herramientas de IA (4)](#-herramientas-de-ia)
-- [🧰 Utilidades del día a día (6)](#-utilidades-del-día-a-día)
+- [🧰 Utilidades del día a día (7)](#-utilidades-del-día-a-día)
 - [Preguntas frecuentes](#preguntas-frecuentes)
 - [Contribuir](#contribuir)
 - [Licencia](#licencia)
@@ -98,6 +98,7 @@ Webs gratis para el día a día: cocina, reparaciones, privacidad y entretenimie
 - [iFixit](https://es.ifixit.com) - Guías gratis paso a paso, con fotos, para reparar móviles, portátiles, consolas y más. En español y sin cuenta. *Nota: Comprueba que la guía es de tu modelo exacto. Ganan vendiendo piezas y herramientas.*
 - [JellyKit](https://jellykit.site) - Caja con más de 540 herramientas que corren en tu navegador sin cuenta y sin subir el archivo: PDF, imagen, vídeo, facturas y más. Suelta el fichero y te sugiere qué hacer. *Nota: proyecto joven (dominio de octubre de 2026) y sin código público; con archivos sensibles, comprueba en la pestaña de red que el fichero no sale de tu equipo.*
 - [JustDeleteMe](https://justdeleteme.xyz) - Directorio con enlaces directos para borrar tus cuentas de miles de servicios, con la dificultad de cada uno. Gratis y open source. *Nota: El dominio actual es justdeleteme.xyz; sus extensiones y apps de las tiendas no son oficiales.*
+- [Klakk](https://tryklakk.com/es/#sound-preview-samples) - Compara cómo suena la tecla A en 14 muestras de teclados mecánicos. Gratis y sin registro. *Nota: Las aplicaciones para Windows y Mac son de pago tras la prueba.*
 - [Radio Garden](https://radio.garden) - Giras un globo 3D y escuchas en directo radios de cualquier país. Gratis y sin registro. *Nota: La web está en inglés, pero tiene radios en español de todo el mundo.*
 - [SuperCook](https://www.supercook.com) - Marcas los ingredientes que tienes en casa y te enseña recetas que puedes hacer con ellos, también en español. Sin cuenta. *Nota: No es supercook.me. Revisa las cantidades en la web original de cada receta.*
 
