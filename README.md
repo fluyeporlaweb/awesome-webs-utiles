@@ -100,6 +100,7 @@ Webs gratis para el día a día: cocina, reparaciones, privacidad y entretenimie
 - [JustDeleteMe](https://justdeleteme.xyz) - Directorio con enlaces directos para borrar tus cuentas de miles de servicios, con la dificultad de cada uno. Gratis y open source. *Nota: El dominio actual es justdeleteme.xyz; sus extensiones y apps de las tiendas no son oficiales.*
 - [Radio Garden](https://radio.garden) - Giras un globo 3D y escuchas en directo radios de cualquier país. Gratis y sin registro. *Nota: La web está en inglés, pero tiene radios en español de todo el mundo.*
 - [SuperCook](https://www.supercook.com) - Marcas los ingredientes que tienes en casa y te enseña recetas que puedes hacer con ellos, también en español. Sin cuenta. *Nota: No es supercook.me. Revisa las cantidades en la web original de cada receta.*
+- [Zetrenoid](https://zetrenoid.com) - Herramientas gratis para limpiar, validar, unir, dividir y convertir archivos CSV y Excel, y para ver datos en Parquet, SQLite y JSONL, sin registro. *Nota: la mayoría de las herramientas procesan el archivo en tu navegador; unas pocas se anuncian como procesamiento seguro en servidor.*
 
 ## Preguntas frecuentes
 
